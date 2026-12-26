@@ -8,6 +8,7 @@ import {
   PiggyBank,
   Settings,
 } from "lucide-react";
+import { NavLink } from "react-router-dom";
 import styles from "./Sidebar.module.css";
 
 const menuItems = [
@@ -31,15 +32,17 @@ function Sidebar() {
 
       <nav className={styles.menu}>
         {menuItems.map(({ name, icon: Icon, path }) => (
-          <button
+          <NavLink
             key={path}
-            className={`${styles.menuItem} ${
-              path === "/" ? styles.active : ""
-            }`}
+            to={path}
+            end={path === "/"}
+            className={({ isActive }) =>
+              `${styles.menuItem} ${isActive ? styles.active : ""}`
+            }
           >
             <Icon size={19} strokeWidth={1.7} />
             <span>{name}</span>
-          </button>
+          </NavLink>
         ))}
       </nav>
     </aside>

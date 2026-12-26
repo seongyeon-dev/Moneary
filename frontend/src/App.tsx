@@ -1,11 +1,7 @@
-import MainLayout from "./layouts/MainLayout";
+import AppRouter from "./routes/AppRouter";
 
 function App() {
-  return (
-    <MainLayout title="홈">
-      <p>대시보드 영역</p>
-    </MainLayout>
-  );
+  return <AppRouter />;
 }
 
 export default App;
