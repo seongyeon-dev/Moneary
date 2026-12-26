@@ -1,15 +1,10 @@
-import Header from "./components/Header";
-import Sidebar from "./components/Sidebar";
+import MainLayout from "./layouts/MainLayout";
 
 function App() {
   return (
-    <div style={{ display: "flex" }}>
-      <Sidebar />
-
-      <div style={{ flex: 1 }}>
-        <Header title="홈" />
-      </div>
-    </div>
+    <MainLayout title="홈">
+      <p>대시보드 영역</p>
+    </MainLayout>
   );
 }
 
