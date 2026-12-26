@@ -1,10 +1,7 @@
+import Header from "./components/Header";
+
 function App() {
-  return (
-    <div>
-      <h1>Moneary</h1>
-      <p>나의 일상, 건강한 소비습관</p>
-    </div>
-  )
+  return <Header title="홈" />;
 }
 
-export default App
+export default App;
